@@ -46,10 +46,10 @@ After instalation the docker will transfer the widgets to the canvas, making its
 
 # MirrorFix Interaction
 
-MirrorFix is a script that helps correcting asymmetry errors. The center of the document is the axis of the mirror operation. It can operate with or without a selection and onto multiple layers simultaneously. When no selection is present the script will select half of the document as the Source and apply it to the other side. Before the script runs it will show a message with the current settings, and if executed it will warn when it is done.
+MirrorFix is a script that helps correcting asymmetry errors. The center of the document is the axis of the mirror operation. It can operate with or without a selection and applied onto multiple layers. When no selection is present the script will select half of the document as the Source and apply it to the other side. Available Sources can be LEFT, RIGHT, TOP, DOWN and a Selection. Before the script runs it will show a message with the current settings, and if executed it will run and warn when it is done.
 
 * **LMB ( click )** : Display a pop-up instruction on canvas
-* **LMB ( hold ) > horizontal or vertical drag > release** : Run the Mirror Fix script to correct asymmetrys, considering the drag direction upon release
+* **LMB ( hold ) > horizontal or vertical drag > release** : Run the Mirror Fix script, considering the drag direction upon release
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_mirrorfix_instructions.png)
 
