@@ -39,16 +39,23 @@ Note: Currently 3 buttons are unsassigned without scripts to run
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_open_close.webp)
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_vector_tools.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_brush_tools.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_transform_tools.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_color_tools.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_overlay_tools.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_select_tools.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_camera_tools.png)
 
 # Extras Menus
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_action_options.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_view_options.png)
 
 <br/>
@@ -62,7 +69,9 @@ MirrorFix is a script that helps correcting asymmetry errors. The center of the 
 * **LMB ( Swipe LEFT or Swipe RIGHT or Swipe UP or Swipe DOWN )** : Run the Mirror Fix script, considering the swipe direction upon release
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_mirrorfix_instructions.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_mirrorfix_end.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_mirrorfix_operation.png)
 
 <br/>
@@ -79,5 +88,7 @@ Color picker is locked unless the plugin Pigment.O is installed. If it is presen
 * **Sliders** : Edit the values in each slider individualy
 
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_color_picker_a.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_color_picker_b.png)
+
 ![Picture](https://raw.githubusercontent.com/EyeOdin/tela/master/tela/PREVIEWS/ta_color_picker_c.png)
